@@ -1,0 +1,6 @@
+<resources>
+    <!-- Tema khusus Splash -->
+    <style name="Theme.BookSwipenew.Splash" parent="Theme.BookSwipenew">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>

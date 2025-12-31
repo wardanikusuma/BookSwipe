@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "563651813382",
+    "firebase_url": "https://bookswipe-e9f24-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "bookswipe-e9f24",
+    "storage_bucket": "bookswipe-e9f24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563651813382:android:33a6439850f22e2cdea387",
+        "android_client_info": {
+          "package_name": "com.rany.bookswipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPqe0IoAB6dTjsRZqJNTM2KKnVKUDg8d8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563651813382:android:4004bed2a21e8c37dea387",
+        "android_client_info": {
+          "package_name": "com.rany.bookswipenew"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPqe0IoAB6dTjsRZqJNTM2KKnVKUDg8d8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
